@@ -5,14 +5,12 @@ if (document.readyState == 'loading') {
 }
 
 function ready() {
-    // 🔹 Add to cart buttons (on charms or other shop pages)
     var addToCartButtons = document.getElementsByClassName('shop-item-button')
     for (var i = 0; i < addToCartButtons.length; i++) {
         var button = addToCartButtons[i]
         button.addEventListener('click', addToCartClicked)
     }
 
-    // 🔹 Only run these if we're on the shopping cart page
     var cartSection = document.getElementsByClassName('cart-items')[0]
     if (cartSection) {
         var removeCartItemButtons = document.getElementsByClassName('btn-danger')
@@ -38,7 +36,7 @@ function ready() {
 }
 
 
-// 🛒 Add item to localStorage when clicked
+// Add item to localStorage when clicked
 function addToCartClicked(event) {
     var button = event.target
     var shopItem = button.closest('.shop-item')
@@ -57,7 +55,7 @@ function addToCartClicked(event) {
     }
 }
 
-// 🛒 Load saved items (only runs on shoppingcart.html)
+// Load saved items (only runs on shoppingcart.html)
 function loadCartFromStorage() {
     var savedCart = JSON.parse(localStorage.getItem('cart')) || []
     var cartItems = document.getElementsByClassName('cart-items')[0]
@@ -70,14 +68,14 @@ function loadCartFromStorage() {
     updateCartTotal()
 }
 
-// 🛍 Purchase button clicked
+// Purchase button clicked
 function purchaseClicked() {
     alert('Thank you for your purchase!')
     var cartItems = document.getElementsByClassName('cart-items')[0]
     while (cartItems.hasChildNodes()) {
         cartItems.removeChild(cartItems.firstChild)
     }
-    localStorage.removeItem('cart') // ✅ clear after purchase
+    localStorage.removeItem('cart')
     updateCartTotal()
 }
 
@@ -107,7 +105,7 @@ function quantityChanged(event) {
     updateCartTotal()
 }
 
-//  Add item row in shoppingcart.html
+//  Add item row in Shoppingcart.html
 function addItemToCart(title, price, imageSrc) {
     var cartRow = document.createElement('div')
     cartRow.classList.add('cart-row')
