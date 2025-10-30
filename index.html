@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Jewellery | Bling</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="container-fluid, initial-scale=1">
+  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+
+  <body>
+    <!--ICONS-->
+    <a class="fas fa-bookmark" alt="Book An Appointment" href="Appointment.html" target="_self"></a>
+    <a class="fas fa-shopping-bag"  alt="Shopping Bag" href="Shoppingcart.html" target="_self"></a>
+    <a class="fas fa-user-alt"  alt="Sign In" href="Signin.html" target="_self"></a>
+    <a class="fas fa-info"   alt="Contact & About Us" href="Contact.html" target="_self"></a>
+
+    <!--LOGO-->
+    <h1><a href="index.html" ><img src="Images/Bling.png" alt="Company Logo" class="logo img-fluid mx-auto justify-self-center d-flex" href="index.html" target="_blank"></a></h1>
+    <!--SearchBar-->
+  <div class="topnav mx-auto justify-self-center d-flex">
+    <div class="search-container mx-auto justify-self-center d-flex">
+      <form action="Browse.html" method="get">
+        <input type="text" id="searchInput" placeholder="Search..." name="search" class="groove">
+        <div id="resultsContainer"></div>
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+    </div>
+  </div>
+  <!--Navbar class="active"-->
+  <ul>
+    <li><a href="Bracelets.html">BRACELETS</a></li>
+    <li><a href="Charms.html">CHARMS</a></li>
+    <li><a href="Necklace.html">NECKLACES</a></li>
+    <li><a href="Rings.html">RINGS</a></li>
+  </ul>
+
+  <div class="slideshow-container">
+
+    <div class="mySlides fade">
+      <img src="Images/Slideshow One.png" style="width:100%" alt="Image of Little Mermaid Rings">
+    </div>
+    
+    <div class="mySlides fade">
+      <img src="Images/Slideshow Two.png" style="width:100%" alt="Image of Tangled Rings">
+    </div>
+    
+    <div class="mySlides fade">
+      <img src="Images/Sildeshow Three.png" style="width:100%" alt="Image of Aladdin Rings" >
+    </div>
+    
+    </div>
+    <br>
+    
+    <div style="text-align:center">
+      <span class="dot"></span> 
+      <span class="dot"></span> 
+      <span class="dot"></span> 
+    </div>
+
+<!-- Gallery Section -->
+<div class="w3-container" style="padding:128px 16px" id="Gallery">
+  <h1 class="w3-center" style="font-family: cursive; text-align: center; font-weight: 600; border-radius: 20px; border-color: #000;">NEW COLLECTION</h1>
+  <p class="w3-center w3-large"></p>
+  <div class="w3-row-padding" style="margin-top:64px">
+    <div class="w3-col l3 m6">
+      <img src="Images/Bracelets/Belle.png" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Beauty & The Beast Bracelet">
+    </div>
+    <div class="w3-col l3 m6">
+      <img src="Images/Bracelets/Chain.png" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Chain Bracelet">
+    </div>
+    <div class="w3-col l3 m6">
+      <img src="Images/Rings/Jasmine.png" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Jasmine Ring">
+    </div>
+    <div class="w3-col l3 m6">
+      <img src="Images/Rings/Cinderella.png" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Cinderella Ring">
+    </div>
+  </div>
+
+  <div class="w3-row-padding w3-section">
+    <div class="w3-col l3 m6">
+      <img src="Images/Necklaces/Pearl.png" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Pearl Necklace">
+    </div>
+    <div class="w3-col l3 m6">
+      <img src="Images/Necklaces/Cinderella.png" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Cinderella Necklace">
+    </div>
+    <div class="w3-col l3 m6">
+      <img src="Images/Charms/Eeyore.png" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Eeyore Charm">
+    </div>
+    <div class="w3-col l3 m6">
+      <img src="Images/Charms/Olaf.png" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Olaf Charm">
+    </div>
+  </div>
+</div>
+
+<footer>
+  <h2><a href="http://127.0.0.1:5501/index.html">BLING.com</a></h2>
+</footer>
+
+<!-- Modal for full size images on click-->
+<div id="modal01" class="w3-modal w3-black" onclick="this.style.display='none'">
+  <span class="w3-button w3-xxlarge w3-black w3-padding-large w3-display-topright" title="Close Modal Image">×</span>
+  <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
+    <img id="img01" class="w3-image">
+    <p id="caption" class="w3-opacity w3-large"></p>
+  </div>
+</div>
+<script>
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+}
+
+
+// Toggle between showing and hiding the sidebar when clicking the menu icon
+var mySidebar = document.getElementById("mySidebar");
+
+function w3_open() {
+  if (mySidebar.style.display === 'block') {
+    mySidebar.style.display = 'none';
+  } else {
+    mySidebar.style.display = 'block';
+  }
+}
+
+// Close the sidebar with the close button
+function w3_close() {
+    mySidebar.style.display = "none";
+}
+</script>
+</body>
+</html>

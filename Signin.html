@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Sign in | Bling</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="container-fluid, initial-scale=1">
+  <script src="main.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="store.js" defer></script>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+  <body>
+    <!--ICONS-->
+    <a class="fas fa-bookmark" alt="Book An Appointment" href="Appointment.html" target="_self"></a>
+    <a class="fas fa-shopping-bag"  alt="Shopping Bag" href="Shoppingcart.html" target="_self"></a>
+    <a class="fas fa-user-alt"  alt="Sign In" href="Signin.html" target="_self"></a>
+    <a class="fas fa-info"   alt="Contact & About Us" href="Contact.html" target="_self"></a>
+
+    <!--LOGO-->
+    <h1><a href="index.html" ><img src="Images/Bling.png" alt="Company Logo" class="logo img-fluid mx-auto justify-self-center d-flex" target="_blank"></a></h1>
+    <!--Title-->
+    <br>
+    <h2   style="border-style: solid; color: white; border-color: black; background-color: black; border-radius: 20px;"class="Login" style="text-align:center">Login with Social Media or Manually</h2>
+    <br>
+    <p><img src="Images/Offer.png" alt="offer" width="90px" height="60px" class="offer img-fluid mx-auto justify-self-center d-flex"></p>
+    <br>
+
+      <div class="container box">
+        <div class="row">
+          <div class="col">
+            <input style="border-color: white;" type="text" id="username" name="username" placeholder="Username" required>
+            <br>
+            <input type="password" id="password" name="password" placeholder="Password" style="border-color:grey" required>
+            <input id="loginBtn" type="button" value="Login">
+          </div>
+        </div>
+      </div>
+
+      <!-- LOGIN COMPLETE MODAL -->
+      <div id="loginModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <h2>Login Complete!</h2>
+          <p>Welcome back to BLING.</p>
+        </div>
+      </div>
+
+      <script>
+        // Get elements
+        const loginBtn = document.getElementById("loginBtn");
+        const modal = document.getElementById("loginModal");
+        const closeBtn = document.getElementsByClassName("close")[0];
+
+        // When Login is clicked
+        loginBtn.onclick = function() {
+          const username = document.getElementById("username").value.trim();
+          const password = document.getElementById("password").value.trim();
+
+          if (!username || !password) {
+            alert("Please fill in both username and password.");
+            return;
+          }
+
+          // Show the modal
+          modal.style.display = "block";
+
+          // Optional: close after 3 seconds automatically
+          setTimeout(() => {
+            modal.style.display = "none";
+          }, 3000);
+        }
+
+        // When the user clicks the (x), close the modal
+        closeBtn.onclick = function() {
+          modal.style.display = "none";
+        }
+
+        // When the user clicks anywhere outside the modal, close it
+        window.onclick = function(event) {
+          if (event.target == modal) {
+            modal.style.display = "none";
+          }
+        }
+      </script>
+      <footer>
+        <h2><a href="http://127.0.0.1:5501/index.html">BLING.com</a></h2>
+    </footer>
+</body>
+</html>

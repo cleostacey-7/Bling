@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Shopping Cart | Bling</title>
+        <meta name="description" content="This is the description">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="styles.css">
+        <script src="main.js" defer></script>
+        <script src="store.js" async></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+        </head>
+    <body>
+    <!--ICONS-->
+    <a class="fas fa-bookmark" alt="Book An Appointment" href="Appointment.html" target="_self"></a>
+    <a class="fas fa-shopping-bag"  alt="Shopping Bag" href="Shoppingcart.html" target="_self"></a>
+    <a class="fas fa-user-alt"  alt="Sign In" href="Signin.html" target="_self"></a>
+    <a class="fas fa-info"   alt="Contact & About Us" href="Contact.html" target="_self"></a>
+
+    <!--LOGO-->
+    <h1><a href="index.html" ><img src="Images/Bling.png" alt="Company Logo" class="logo img-fluid mx-auto justify-self-center d-flex" href="index.html" target="_blank"></a></h1>
+    <!--SearchBar-->
+  <div class="topnav mx-auto justify-self-center d-flex">
+    <div class="search-container mx-auto justify-self-center d-flex">
+      <form action="Browse.html" method="get">
+        <input type="text" id="searchInput" placeholder="Search..." name="search" class="groove">
+        <div id="resultsContainer"></div>
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+    </div>
+  </div>
+  <section class="container content-sections" style="background-color:white; border-radius: 20px;">
+     <h2 class="section-header">CART</h2>
+        <div class="cart-row">
+            <span class="cart-item cart-header cart-column">ITEM</span>
+            <span class="cart-price cart-header cart-column">PRICE</span>
+            <span class="cart-quantity cart-header cart-column">QUANTITY</span>
+        </div>
+        <div class="cart-items">
+        </div>
+        <div class="cart-total">
+            <strong class="cart-total-title">Total</strong>
+            <span class="cart-total-price">£0</span>
+        </div>
+        <button class="btn btn-primary btn-purchase" type="button" style="background-color:grey; border-color: rgb(112, 112, 112);">PURCHASE</button>
+    </section>
+    <br>
+    <footer>
+        <h2><a href="http://127.0.0.1:5501/index.html">BLING.com</a></h2>
+    </footer>
+    </body>
+</html>

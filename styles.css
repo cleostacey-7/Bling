@@ -1,0 +1,535 @@
+/* --- FONT STYLES --- */
+/* Used globally */
+.clicker-script-regular {
+  font-family: "Clicker Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* --- LOGO AND OFFERS --- */
+/* Used on index.html, store.html, Browse.html, other pages with top logo */
+.logo {
+  width: 580px;
+  height: auto;
+}
+/* --- OFFERS --- */
+/* Used on Signin.html*/
+.offer {
+  width: 580px;
+  height: auto;
+  margin-left: 550px; /* likely index.html or promotions */
+}
+
+/* --- BODY --- */
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 28px;
+}
+
+/*Footer*/
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #000000;
+  color: white;
+}
+
+/* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 700px) {
+  .container, .navbar {   
+    flex-direction: column;
+  }
+}
+/* --- NAVIGATION BAR --- */
+/* Used globally on index.html*/
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: black;
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Clicker Script", cursive;
+  font-weight: bolder;
+  border-style: solid; 
+  border-color: black;
+  font-size: 20px;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 24px 100px;
+  text-decoration: none;
+  font-family: "Clicker Script", cursive;
+  font-weight: bolder;
+}
+
+ul li a:hover {
+  background-color: #a1a0a0;
+}
+
+ul li a.active {
+  background-color: #ebf8ff;
+}
+
+/* --- Responsive navigation for smaller screens --- */
+@media (max-width: 768px) {
+  ul {
+    flex-direction: column;      
+    align-items: stretch;        
+  }
+  ul li {
+    float: none;                 
+    width: 100%;                 
+  }
+  ul li a {
+    padding: 16px;               
+    font-size: 18px;             
+    text-align: center;
+    border-bottom: 1px solid #333; 
+  }
+  ul li a:hover {
+    background-color: #555;      
+  }
+}
+
+/* --- SEARCH BAR --- */
+/* Used in index.html*/
+.topnav {
+  overflow: hidden;
+  background-color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.topnav .search-container {
+  float: right;
+}
+
+.topnav input[type=text] {
+  padding: 6px;
+  margin-top: 8px;
+  font-size: 17px;
+  border: groove;
+  width: 700px;
+  font-weight: bold;
+  border-radius: 30px;
+}
+
+.topnav .search-container button {
+  float: right;
+  padding: 8px 10px;
+  margin-top: -70px;
+  margin-right: -60px;
+  background: #ffffff;
+  font-size: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.topnav .search-container button:hover {
+  background: #cccccc;
+}
+
+/* Responsive adjustments for search bar */
+@media screen and (max-width: 700px) {
+  .topnav .search-container {
+    float: none;
+  }
+  .topnav a, .topnav input[type=text], .topnav .search-container button {
+    float: none;
+    display: block;
+    text-align: left;
+    width: 100%;
+    margin: 0;
+    padding: 14px;
+  }
+  .topnav input[type=text] {
+    border: 4px solid #ccc;  
+  }
+}
+
+/* Flex layout for search container form */
+.topnav .search-container form {
+  display: flex;           
+  align-items: center;     
+  gap: 10px;               
+}
+
+.topnav .search-container input[type=text] {
+  flex: 1;                 
+  min-width: 200px;        
+  margin-top: 0;           
+}
+
+.topnav .search-container button {
+  flex: 0 0 auto;          
+  margin-top: 0;           
+}
+
+@media screen and (max-width: 700px) {
+  .topnav .search-container form {
+    flex-direction: column; 
+    align-items: center;
+    gap: 10px;
+  }
+  .topnav .search-container input[type=text] {
+    width: 90%;
+  }
+  .topnav .search-container button {
+    width: 50%;
+  }
+}
+
+/* --- GENERAL STYLES --- */
+p.groove { border-style: groove; }
+.mySlides { display: none; }
+img { vertical-align: middle; }
+
+/* --- SLIDESHOW --- */
+/* Used in index.html */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+.text { color: #f2f2f2; font-size: 15px; padding: 8px 12px; position: absolute; bottom: 8px; width: 100%; text-align: center; }
+.numbertext { color: #f2f2f2; font-size: 12px; padding: 8px 12px; position: absolute; top: 0; }
+.dot { height: 15px; width: 15px; margin: 0 2px; background-color: #ffffff; border-radius: 50%; display: inline-block; transition: background-color 0.6s ease; }
+.active { background-color: #ffffff; }
+.fade { animation-name: fade; animation-duration: 1.5s; }
+@keyframes fade { from {opacity: .4} to {opacity: 1} }
+
+/* --- ICONS --- */
+.fa-user-alt, .fa-bookmark, .fa-shopping-bag, .fa-info{
+  font-size: 45px;
+  color: black;
+  position: absolute;     
+  top: 20px;
+  left: 20px;
+  display: flex;
+}
+.fa-user-alt{
+  left: 10px;
+}
+ .fa-bookmark{
+  left: 90px;
+}
+.fa-shopping-bag {
+  left: 170px;
+}
+
+.fa-info{
+  left:250px;
+}
+@media (max-width: 1000px) {
+  .fa-user-alt, .fa-bookmark, .fa-shopping-bag, .fa-info { position: static; margin: 10px; font-size: 30px; }
+}
+
+/* --- APPOINTMENT PAGE --- */
+.appointment {
+  font-family: "Clicker Script", cursive;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 20px;
+  border-color: #000;
+}
+p.solid { border-style: solid; }
+.container { font-size: 10px; font-weight: bolder; color: rgb(0,0,0); }
+
+/* --- SHOP PAGES --- */
+/* Charms.html, Bracelets.html, Necklace.html, Rings.html */
+.shop { border-radius: 20px; }
+
+.button1 {
+  background-color: #2e2c2c;
+  border: none;
+  color: white;
+  padding: 16px 32px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 4px 2px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.Confirm { text-align: center; font-weight: 600; }
+
+.Charms, .Bracelets, .Necklaces, .Rings, .Login, .Results {
+  font-family: "Clicker Script", cursive;
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+  border-style: solid; 
+  color: white; 
+  border-color: black;
+  background-color: black; 
+  border-radius: 20px;
+}
+
+/* --- CARDS / SHOP ITEMS --- */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px auto;
+}
+
+#resultsContainer .card { width: 250px; flex: none; }
+
+.card {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 15px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  max-width: 200px;
+  padding: 10px;
+  background-color: #fff;
+}
+
+.shop-item-image { border-radius: 10px; width: 100%; height: auto; }
+.shop-item-details { margin-top: 10px; }
+.shop-item-button {
+  background-color: #000; border: none; color: white; padding: 10px; width: 100%; cursor: pointer; border-radius: 10px; font-size: 16px;
+}
+.shop-item-button:hover { opacity: 0.7; }
+
+/* --- CHECKOUT / CART --- */
+/* Shopping Cart.html */
+.row { display: flex; flex-wrap: wrap; margin: 0 -16px; }
+.col-25 { flex: 25%; padding: 0 16px; }
+.col-50 { flex: 50%; padding: 0 16px; }
+.col-75 { flex: 75%; padding: 0 16px; }
+.cart-header { font-weight: bold; font-size: 1.25em; color: #333; }
+.cart-column { display: flex; align-items: center; border-bottom: 1px solid black; margin-right: 1.5em; padding-bottom: 10px; margin-top: 10px; }
+.cart-row { display: flex; }
+.cart-item { width: 45%; }
+.cart-price { width: 20%; font-size: 1.2em; color: #333; }
+.cart-quantity { width: 35%; }
+.cart-item-title { color: #333; margin-left: .5em; font-size: 1.2em; }
+.cart-item-image { width: 75px; height: auto; border-radius: 10px; }
+.btn-danger { color: white; background-color: #494949; border: none; border-radius: .3em; font-weight: bold; }
+.btn-danger:hover { background-color: #8d8d8d; }
+.cart-quantity-input { height: 34px; width: 50px; border-radius: 5px; border: 1px solid #aaaaaa; background-color: #eee; color: #333; padding: 0; text-align: center; font-size: 1.2em; margin-right: 25px; }
+.cart-row:last-child { border-bottom: 1px solid black; }
+.cart-row:last-child .cart-column { border: none; }
+.cart-total { text-align: end; margin-top: 10px; margin-right: 10px; }
+.cart-total-title { font-weight: bold; font-size: 1.5em; color: black; margin-right: 20px; }
+.cart-total-price { color: #333; font-size: 1.1em; }
+.btn-purchase { display: block; margin: 40px auto 80px auto; font-size: 1.75em; color: rgb(0,0,0); }
+
+/* --- MODAL --- */
+.modal { display: none; position: fixed; z-index: 1; padding-top: 100px; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.4); }
+.modal-content { background-color: #fefefe; margin: auto; padding: 20px; border: 1px solid #888; width: 80%; }
+.close { color: #aaaaaa; float: right; font-size: 28px; font-weight: bold; }
+.close:hover, .close:focus { color: #000; text-decoration: none; cursor: pointer; }
+
+/* --- BUTTONS --- */
+.myBtn {
+  background-color: #2e2c2c;
+  border: none;
+  color: white;
+  padding: 16px 32px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 4px 2px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+  border-radius: 20px;
+}
+/*About & Contact Page*/
+.About{
+  font-family: "Clicker Script", cursive;
+}
+.Contact{
+  font-family: "Clicker Script", cursive;
+  font-weight:bold;
+
+}
+@media screen and (max-width: 650px) {
+  .column {
+    width: 100%;
+    display: block;
+  }
+}
+/*Browse Page*/
+#resultsContainer {
+  display: flex;
+  flex-wrap: wrap;          
+  justify-content: center;  
+  gap: 20px;                
+}
+
+.shop-item {
+  width: 22%;             
+  min-width: 250px;       
+  text-align: center;
+}
+
+/* --- GENERAL INPUTS --- */
+/* Signin.html, Appointment.html */
+input, .btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  margin: 5px 0;
+  opacity: 0.85;
+  display: inline-block;
+  font-size: 17px;
+  line-height: 20px;
+  text-decoration: none;
+}
+
+input:hover, .btn:hover { opacity: 1; }
+input[type=submit] { background-color: #1a1a1a; color: white; cursor: pointer; }
+
+/*Sign In*/
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.4);
+}
+.modal-content {
+  background-color: white;
+  margin: 15% auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 50%;
+  text-align: center;
+}
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.close:hover { color: rgb(74, 74, 74); }
+
+/* --- MEDIA QUERIES / RESPONSIVE --- */
+/* --- Global responsive adjustments --- */
+
+/* Logo resizing */
+@media (max-width: 768px) {
+  .logo {
+    width: 250px; 
+    margin: 0 auto; 
+    display: block;
+  }
+}
+
+/* Navigation bar */
+@media (max-width: 950px) {
+  ul {
+    flex-direction: column;      
+    align-items: stretch;        
+  }
+  ul li {
+    float: none;
+    width: 100%;
+  }
+  ul li a {
+    padding: 16px;
+    font-size: 18px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+  }
+}
+
+/* Search bar adjustments */
+@media (max-width: 800px) {
+  .topnav .search-container form {
+    flex-direction: column; 
+    align-items: center;
+    gap: 10px;
+  }
+  .topnav .search-container input[type=text] {
+    width: 90%;
+  }
+  .topnav .search-container button {
+    width: 50%;
+  }
+}
+
+/* Icons adjustments (header icons for all pages) */
+@media (max-width: 768px) {
+  .fa-user-alt,
+  .fa-bookmark,
+  .fa-shopping-bag {
+    position: static;
+    margin: 10px;
+    font-size: 30px;
+  }
+}
+
+/* Cards/shop items */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  #resultsContainer .card {
+    width: 80%; 
+  }
+}
+
+/* Checkout/cart layout */
+@media (max-width: 800px) {
+  .row {
+    flex-direction: column-reverse;
+  }
+  .col-25, .col-50, .col-75 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .vl { display: none; } 
+  .hide-md-lg { display: block; text-align: center; }
+}
+
+/* General adjustments for small screens */
+@media (max-width: 600px) {
+  body {
+    font-size: 20px; 
+  }
+
+  .Charms, .Bracelets, .Necklaces, .Rings, .Login, .Results {
+    font-size: 35px; 
+  }
+
+  .button1, .myBtn, .shop-item-button {
+    padding: 12px 20px; 
+    font-size: 14px;
+  }
+}
+@media (max-width: 768px) {
+  #resultsContainer {
+    flex-direction: column; 
+    align-items: center;    
+  }
+
+  .shop-item {
+    width: 80%
+  }
+}
