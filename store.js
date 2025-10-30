@@ -44,7 +44,7 @@ function addToCartClicked(event) {
     var price = shopItem.getElementsByClassName('shop-item-price')[0].innerText
     var imageSrc = shopItem.getElementsByClassName('shop-item-image')[0].src
 
-    // Save to localStorage (no on-page cart update here)
+    // Save to localStorage
     var cart = JSON.parse(localStorage.getItem('cart')) || []
     if (!cart.find(item => item.title === title)) {
         cart.push({ title, price, imageSrc, quantity: 1 })
@@ -55,7 +55,7 @@ function addToCartClicked(event) {
     }
 }
 
-// Load saved items (only runs on shoppingcart.html)
+// Load saved items
 function loadCartFromStorage() {
     var savedCart = JSON.parse(localStorage.getItem('cart')) || []
     var cartItems = document.getElementsByClassName('cart-items')[0]
